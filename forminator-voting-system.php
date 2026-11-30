@@ -7,7 +7,7 @@
  * Author URI:      https://oljo.online
  * Text Domain:     fvs
  * Domain Path:     /languages
- * Version:         0.3.0
+ * Version:         0.4.0
  *
  * @package         Forminator_voting_system
  */

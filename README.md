@@ -6,7 +6,7 @@
 * Requires at least: 6.8.1
 * Tested up to: 6.8.1
 * Requires PHP: 8.3.0
-* Stable tag: 0.1.0
+* Stable tag: 0.4.0
 * License: MIT
 * License URI: https://opensource.org/license/MIT
 * Text Domain: fvs
@@ -29,6 +29,9 @@ Makes it possible to block IP addresses.
 5. Configure votation rules on the plugin's settings page in Wordpress admin.
 
 ## Changelog
+
+### 0.4.0
+Remove email adresses from votation
 
 ### 0.1.0
 * First version.
