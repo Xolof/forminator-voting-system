@@ -47,6 +47,7 @@ class ResultsFetcher {
 			ON post_id=form_id
 		WHERE
 			form_id IN ($votation_form_id_placeholders)
+			AND meta_key="forminator_form_meta"
 		GROUP BY form_id;
 		EOD;
 
