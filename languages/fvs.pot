@@ -125,8 +125,8 @@ msgid "Forms for votation:"
 msgstr "Formulär för omröstning:"
 
 #: templates/votation_settings.php:36
-msgid "Allow multiple submissions on the same form from the same IP-address"
-msgstr "Tillåt flera inlämningar på samma formulär från samma Ip-adress"
+msgid "Allow multiple submissions on the same form from the same IP-address?"
+msgstr "Tillåt flera inlämningar på samma formulär från samma Ip-adress?"
 
 #: templates/votation_settings.php:44
 msgid "Blocked IP-addresses. Enter a comma separated list of IP-addresses."
