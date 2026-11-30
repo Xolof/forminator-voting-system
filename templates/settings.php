@@ -16,7 +16,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 <?php if ( current_user_can( 'manage_options' ) ) : ?>
 	<?php $fvs_nonce = wp_create_nonce( 'fvs_nonce' ); ?>
 	<div class="fvs_form">
-	<form 
+	<form
 		action="<?php echo esc_url( admin_url( 'admin-post.php' ) ); ?>"
 		method="POST"
 		id="fvs_form"
@@ -37,19 +37,19 @@ if ( ! defined( 'ABSPATH' ) ) {
 		</fieldset>
 		<br>
 		<fieldset>
-		<legend><?php echo esc_html__( 'Allow multiple submissions from the same IP-address', 'fvs' ); ?></legend>
+		<legend><?php echo esc_html__( 'Allow multiple submissions on the same form from the same IP-address', 'fvs' ); ?></legend>
 		<select name="fvs_allow_multiple_votes_from_same_ip" id="fvs_allow_multiple_votes_from_same_ip">
 		<option value="yes" <?php echo 'yes' === $fvs_allow_multiple_votes_from_same_ip ? 'selected' : null; ?>><?php echo esc_html__( 'Yes' ); ?></option>
 		<option value="no" <?php echo 'no' === $fvs_allow_multiple_votes_from_same_ip ? 'selected' : null; ?>><?php echo esc_html__( 'No' ); ?></option>
-		</select> 
+		</select>
 		</fieldset>
 		<br>
 		<fieldset>
 		<legend><?php echo esc_html__( 'Blocked IP-addresses. Enter a comma separated list of IP-addresses.', 'fvs' ); ?></legend>
-		<textarea 
-			id="blocked_ips" 
-			name="blocked_ips" 
-			rows="5" 
+		<textarea
+			id="blocked_ips"
+			name="blocked_ips"
+			rows="5"
 			cols="35"
 		><?php echo esc_html( implode( ',', $fvs_ip_block_list ) ); ?></textarea>
 		</fieldset>
